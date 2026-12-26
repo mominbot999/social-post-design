@@ -31,6 +31,7 @@ If the scripts can't run (no Python/Playwright), deliver the HTML and tell the u
 | List | Tips, steps, "5 things…" | `layouts/list.md` |
 | Carousel | Multi-slide stories and tutorials | `layouts/carousel.md` |
 | Quote | Quotes from the brand's own people or a real, attributed customer | `layouts/quote.md` |
+| Review grid | Up to three short, attributed customer reviews | `layouts/review-grid.md` |
 | Split | Before/after, this vs that, problem → solution | `layouts/split.md` |
 | Event | Webinars, launches, store openings, dates | `layouts/event.md` |
 | Hiring | Job openings | `layouts/hiring.md` |
