@@ -14,12 +14,16 @@ Works with Claude Code, Codex, Cursor and any host that supports Agent Skills.
 
 ![Thumbnail](docs/gallery/06-thumbnail.png)
 
+| Review grid · square | Review grid · portrait |
+|---|---|
+| ![Square review placeholders](docs/gallery/08-review-grid-square.png) | ![Portrait review placeholders](docs/gallery/08-review-grid-portrait.png) |
+
 ## Why
 
 Ask an AI agent for "an Instagram post" and you usually get a random gradient, clip-art, tiny text and the wrong size. This skill gives the agent:
 
 - **Exact formats** — `portrait` 1080×1350, `square`, `story` 1080×1920, `landscape` 1200×628, `thumb` 1280×720, `cover` 1640×624 — with safe zones for each platform.
-- **12 proven layouts** — statement, offer, stat, list, carousel, quote, split, event, hiring, product spotlight, story CTA, thumbnail.
+- **13 layouts** — statement, offer, stat, list, carousel, quote, review grid, split, event, hiring, product spotlight, story CTA, thumbnail.
 - **An editorial design system** — big confident type, one accent colour, real whitespace, light/dark and brand palettes, everything sized in canvas units so one design re-flows across formats.
 - **A self-check** (`check.py`) that catches overflow, clipped text, text too small for a phone, story UI zones and fonts that failed to load — before you see the result.
 - **Export** (`export.py`) to PNG, JPG or PDF, every canvas in the file at once, optional 2× scale.
